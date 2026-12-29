@@ -13,7 +13,6 @@ When Uncertainty Doesn’t Help: Operator Learning Ignores Belief Uncertainty in
 When the Optimal No-Trade Band Loses: Mixed Trading Costs, Robustness, and a Liquidity Tilt in U.S. Equities
 Signal Retirement under Trade Netting and Unobserved Alpha Decay
 Liquidation Risk and the Geometry of Rebalancing in the Perpetual-Futures Carry Trade
-Misjudged Persistence and Dynamic Trading
 
 === Derivatives & Hedging
 When Does Deep Hedging Beat the No-Trade Band? Exact Benchmarks, the Centre of the Band, and Model Misspecification
@@ -35,5 +34,4 @@ What Pension Balances Can Reveal about Portfolio Reallocation: Partial Identific
 
 === Planning & Robot Learning
 Permutation-Equivariant Decentralized Tree Search with Exchangeable Resource Arbitration for Multi-Agent Path Finding
-CanonMCTS: Compute-Efficient Equivariant Neural Planning via Stabilizer-Aware Orbit Canonicalization
 Geometric Deep Reinforcement Learning for 3D Robotic Manipulators via SO(3)-Equivariance and Inverse Kinematics Prior
