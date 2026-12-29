@@ -1,0 +1,20 @@
+# HOW TO EDIT
+#   == Research area
+#   One or two sentences about it
+#   Demo: Name | https://link (optional)
+# A line starting with # is not shown on the website.
+
+== Trading Costs & Systematic Trading
+When to trade and when to wait: no-trade bands, signal decay, and liquidity.
+
+== Derivatives & Hedging
+Hedging under transaction costs, P&L attribution, volatility surfaces, and American basket options.
+
+== Portfolio Choice & Stochastic Control
+Dynamic allocation under constraints, drawdown limits, and recursive preferences.
+Demo: Epstein–Zin utility | https://sites.google.com/view/wonchan/research-interests/epstein-zin-utility
+Demo: Portfolio control and hedging | https://sites.google.com/view/wonchan/research-interests/portfolio-optimization
+Demo: HJB residual | https://sites.google.com/view/wonchan/research-interests/hjb-pinn
+
+== Reinforcement Learning & Planning
+Symmetry-aware learning and tree search, with applications to robotics.
