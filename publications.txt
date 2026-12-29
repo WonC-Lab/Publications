@@ -1,0 +1,39 @@
+# HOW TO EDIT
+#   == Section
+#   === Subsection
+#   Title | https://link (link is optional)
+# A line starting with # is not shown on the website.
+
+== Published
+When Uncertainty Doesn’t Help: Operator Learning Ignores Belief Uncertainty in Portfolio Optimization | https://doi.org/10.1016/j.finr.2026.100107
+
+== Working Papers
+
+=== Trading Costs & Systematic Trading
+When the Optimal No-Trade Band Loses: Mixed Trading Costs, Robustness, and a Liquidity Tilt in U.S. Equities
+Signal Retirement under Trade Netting and Unobserved Alpha Decay
+Liquidation Risk and the Geometry of Rebalancing in the Perpetual-Futures Carry Trade
+Misjudged Persistence and Dynamic Trading
+
+=== Derivatives & Hedging
+When Does Deep Hedging Beat the No-Trade Band? Exact Benchmarks, the Centre of the Band, and Model Misspecification
+Exact Dimension Reduction and Robust Equivariant Hedging under Transaction Costs
+What Makes an Option Desk Pass the FRTB P&L Attribution Test? Evidence from SPX Options, 2012–2025
+The Risk–Compliance Trade-off in Derivatives Hedging: When P&L Attribution Penalizes Risk Reduction
+Martingale Mixture Models for Arbitrage-Free Implied Volatility Surfaces: Exact Discretisation and Amortised Calibration
+Large-Basket Asymptotics for American Basket Options: An Effective Low-Dimensional Model and the Irrelevance of Constituent Information
+Quantitative Block Homogenization for American Basket Options under Sector-Clustered Jump-Diffusion Models
+
+=== Portfolio Choice, Stochastic Control & Optimization
+When Does an Optimal Drawdown-Constrained Policy Beat a Simple Rule?
+Size Transfer for Constrained Portfolio Policies: Exact Feasibility Layers and Mean-Field Limits
+Equivariant Pontryagin-Guided Policy Optimization for Non-Stationary Kim–Omberg Portfolio Choice
+Two-Sided A Posteriori Welfare Bounds for Constrained Epstein–Zin Portfolio Choice
+Minimax Learning of Intertemporal Substitution Effects in Rare-Disaster Portfolios
+Two-Sided Water-Filling under Random Clocks: Obstacle Flows, Invariant Laws, and Quantitative Averaging
+What Pension Balances Can Reveal about Portfolio Reallocation: Partial Identification from Korean Default-Option Disclosures
+
+=== Planning & Robot Learning
+Permutation-Equivariant Decentralized Tree Search with Exchangeable Resource Arbitration for Multi-Agent Path Finding
+CanonMCTS: Compute-Efficient Equivariant Neural Planning via Stabilizer-Aware Orbit Canonicalization
+Geometric Deep Reinforcement Learning for 3D Robotic Manipulators via SO(3)-Equivariance and Inverse Kinematics Prior
