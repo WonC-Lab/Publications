@@ -1,0 +1,49 @@
+name: Build CV
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - CV.tex
+      - .github/workflows/cv.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  cv:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}CV.pdf
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install LaTeX
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends texlive-latex-recommended texlive-latex-extra lmodern
+
+      - name: Build PDF
+        run: |
+          mkdir -p site
+          pdflatex -interaction=nonstopmode -halt-on-error -output-directory=site CV.tex
+          pdflatex -interaction=nonstopmode -halt-on-error -output-directory=site CV.tex
+          rm -f site/*.aux site/*.log site/*.out
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - id: deploy
+        uses: actions/deploy-pages@v5
