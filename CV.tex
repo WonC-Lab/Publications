@@ -1,0 +1,141 @@
+\documentclass[10pt, letterpaper]{article}
+
+% Packages
+\usepackage[top=0.65in, bottom=0.75in, left=0.72in, right=0.72in, footskip=0.35in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{microtype}
+
+% Line spacing
+\linespread{1.2}
+
+% Colors
+\definecolor{navy}{RGB}{15, 45, 95}
+\definecolor{darkgray}{RGB}{55, 55, 55}
+
+% Section Formatting
+\titleformat{\section}{\large\bfseries\color{navy}\uppercase}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{14pt}{8pt}
+
+\titleformat{\subsection}{\normalsize\bfseries\color{darkgray}}{}{0em}{}
+\titlespacing*{\subsection}{0pt}{10pt}{4pt}
+
+% List Formatting
+\setlist[itemize]{itemsep=4pt, topsep=4pt, parsep=0pt, leftmargin=1.3em}
+\setlist[enumerate]{itemsep=4pt, topsep=4pt, parsep=0pt, leftmargin=2em}
+
+\pagestyle{plain} % 2페이지이므로 하단 페이지 번호 표시
+
+\begin{document}
+
+%-------------------- HEADER --------------------
+\begin{center}
+    {\LARGE \textbf{WonChan Cho}} \\
+    \vspace{4pt}
+    \small
+    Department of Mathematics, Sungkyunkwan University, Suwon 16419, Republic of Korea \\
+    \vspace{2pt}
+    \href{mailto:chln0124@skku.edu}{chln0124@skku.edu} $\;\vert\;$ 
+    \href{https://sites.google.com/view/wonchan/home}{Website} $\;\vert\;$ 
+    \href{https://github.com/WonC-Lab}{GitHub} $\;\vert\;$ 
+    \href{https://scholar.google.com/citations?user=7dUphQQAAAAJ&hl=ko&authuser=1}{Google Scholar}
+\end{center}
+
+\vspace{-2pt}
+
+%-------------------- SUMMARY --------------------
+\section{Quantitative Research Profile}
+\begin{itemize}
+    \item \textbf{Core Focus:} Quantitative Researcher (Ph.D. Candidate in Mathematics) specializing in continuous-time stochastic control, transaction-cost-aware portfolio optimization, high-dimensional derivatives pricing, and equivariant deep reinforcement learning.
+    \item \textbf{Research Track Record:} Sole author of \textbf{20 research papers} (\textbf{1 published}, \textbf{19 under peer review}) bridging rigorous financial mathematics with scalable neural solvers and empirical U.S. equity microstructure.
+\end{itemize}
+
+%-------------------- EDUCATION --------------------
+\section{Education}
+\noindent\textbf{Sungkyunkwan University (SKKU)}, Suwon, Republic of Korea \hfill \textit{Mar. 2023 -- Present} \\
+\textbf{Ph.D. Candidate (ABD) in Mathematics} (Integrated M.S./Ph.D. Program) \hfill \textit{Expected Defense: 2028}
+\begin{itemize}
+    \item \textbf{Coursework \& Exams:} Completed all doctoral coursework; passed doctoral qualifying examinations.
+    \item \textbf{Research Areas:} Stochastic Optimal Control, Transaction Cost \& Liquidity Modeling, High-Dimensional Free-Boundary PDE/PIDE, Geometric \& Equivariant Deep Learning.
+\end{itemize}
+
+%-------------------- QUANTITATIVE PROJECTS & SYSTEMS --------------------
+\section{Selected Quantitative Projects \& Implementations}
+\noindent\textbf{Learning-Augmented Multi-Period Portfolio Optimization Engine} \\ \textit{Python, PyTorch, Gurobi, NumPy}
+\begin{itemize}
+    \item Formulated a multi-period portfolio execution and rebalancing framework incorporating mixed fixed-and-proportional transaction costs, drawdown constraints, and liquidity tilts across U.S. equities.
+    \item Designed exact feasibility layers and continuous-relaxation neural policies with optimality certificates, outperforming classical no-trade-band heuristics in out-of-sample Sharpe ratio and turnover efficiency.
+\end{itemize}
+
+\vspace{8pt}
+\noindent\textbf{Equivariant Neural PDE/PIDE \& Stochastic Control Solvers (MartingaleONet)} \\ \textit{PyTorch, SciPy, Linux/HPC}
+\begin{itemize}
+    \item Built permutation- and $SO(3)$-equivariant deep learning architectures coupled with Pontryagin Maximum Principle and martingale-constrained losses to solve high-dimensional American basket option pricing and non-stationary Kim-Omberg portfolio choice problems.
+    \item Reduced curse-of-dimensionality bottlenecks in free-boundary homogenization and multi-asset jump-diffusion networks compared to standard Monte Carlo and finite-difference baselines.
+\end{itemize}
+
+%-------------------- TECHNICAL SKILLS --------------------
+\section{Technical \& Quantitative Skills}
+\begin{itemize}
+    \item \textbf{Programming \& Optimization:} Python, PyTorch (Custom Equivariant Layers, Physics-Informed Neural Networks, MCTS), NumPy, SciPy, Pandas, Polars, Numba, Gurobi/CVXPY, Git, Linux/HPC, \LaTeX.
+    \item \textbf{Quantitative Finance \& Math:} Stochastic Calculus, Martingale Theory, Dynamic Programming (HJB/QVI), Numerical PDE/PIDE Solvers, Monte Carlo Variance Reduction, Asymptotic \& Homogenization Analysis, Empirical Market Microstructure.
+\end{itemize}
+
+\newpage
+
+%-------------------- PUBLICATIONS & WORKING PAPERS --------------------
+\section{Publications \& Working Papers (20 Sole-Author Manuscripts)}
+
+\subsection{Published}
+\begin{enumerate}
+    \item \href{https://doi.org/10.1016/j.finr.2026.100107}{When Uncertainty Doesn't Help: Operator Learning Ignores Belief Uncertainty in Portfolio Optimization}, \textit{Finance Research Open}, vol.~2, 100107, 2026.
+\end{enumerate}
+
+\subsection{Trading Costs \& Systematic Trading (Under Review)}
+\begin{enumerate}[resume]
+    \item When the Optimal No-Trade Band Loses: Mixed Trading Costs, Robustness, and a Liquidity Tilt in U.S. Equities.
+    \item Signal Retirement under Trade Netting and Unobserved Alpha Decay.
+    \item Liquidation Risk and the Geometry of Rebalancing in the Perpetual-Futures Carry Trade.
+\end{enumerate}
+
+\subsection{Derivatives \& Hedging (Under Review)}
+\begin{enumerate}[resume]
+    \item When Does Deep Hedging Beat the No-Trade Band? Exact Benchmarks, the Centre of the Band, and Model Misspecification.
+    \item Exact Dimension Reduction and Robust Equivariant Hedging under Transaction Costs.
+    \item What Makes an Option Desk Pass the FRTB P\&L Attribution Test? Evidence from SPX Options, 2012--2025.
+    \item The Risk--Compliance Trade-off in Derivatives Hedging: When P\&L Attribution Penalizes Risk Reduction.
+    \item Martingale Mixture Models for Arbitrage-Free Implied Volatility Surfaces: Exact Discretisation and Amortised Calibration.
+    \item Large-Basket Asymptotics for American Basket Options: An Effective Low-Dimensional Model and the Irrelevance of Constituent Information.
+    \item Quantitative Block Homogenization for American Basket Options under Sector-Clustered Jump-Diffusion Models.
+\end{enumerate}
+
+\subsection{Portfolio Choice, Stochastic Control \& Optimization (Under Review)}
+\begin{enumerate}[resume]
+    \item When Does an Optimal Drawdown-Constrained Policy Beat a Simple Rule?
+    \item Size Transfer for Constrained Portfolio Policies: Exact Feasibility Layers and Mean-Field Limits.
+    \item Equivariant Pontryagin-Guided Policy Optimization for Non-Stationary Kim--Omberg Portfolio Choice.
+    \item Two-Sided A Posteriori Welfare Bounds for Constrained Epstein--Zin Portfolio Choice.
+    \item Minimax Learning of Intertemporal Substitution Effects in Rare-Disaster Portfolios.
+    \item Two-Sided Water-Filling under Random Clocks: Obstacle Flows, Invariant Laws, and Quantitative Averaging.
+    \item What Pension Balances Can Reveal about Portfolio Reallocation: Partial Identification from Korean Default-Option Disclosures.
+\end{enumerate}
+
+\subsection{Planning \& Robot Learning (Under Review)}
+\begin{enumerate}[resume]
+    \item Permutation-Equivariant Decentralized Tree Search with Exchangeable Resource Arbitration for Multi-Agent Path Finding.
+    \item Geometric Deep Reinforcement Learning for 3D Robotic Manipulators via $SO(3)$-Equivariance and Inverse Kinematics Prior.
+\end{enumerate}
+
+%-------------------- ADDITIONAL INFORMATION --------------------
+\section{Additional Information}
+\begin{itemize}
+    \item \textbf{Military Service:} Social Service Agent, Republic of Korea \textit{(Expected Discharge: Nov. 18, 2027; full-time availability thereafter with no further military obligations)}.
+    \item \textbf{Languages:} Korean (Native), English (Fluent in Technical Writing \& Quantitative Research).
+\end{itemize}
+
+\end{document}
