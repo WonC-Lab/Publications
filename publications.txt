@@ -13,6 +13,7 @@ When Uncertainty Doesn’t Help: Operator Learning Ignores Belief Uncertainty in
 When the Optimal No-Trade Band Loses: Mixed Trading Costs, Robustness, and a Liquidity Tilt in U.S. Equities
 Signal Retirement under Trade Netting and Unobserved Alpha Decay
 Liquidation Risk and the Geometry of Rebalancing in the Perpetual-Futures Carry Trade
+Forecast optimism in drawdown-constrained portfolio policies: exact decomposition, trading memory and correction
 
 === Derivatives & Hedging
 When Does Deep Hedging Beat the No-Trade Band? Exact Benchmarks, the Centre of the Band, and Model Misspecification
@@ -31,6 +32,7 @@ Two-Sided A Posteriori Welfare Bounds for Constrained Epstein–Zin Portfolio Ch
 Two-Sided Water-Filling under Random Clocks: Obstacle Flows, Invariant Laws, and Quantitative Averaging
 What Pension Balances Can Reveal about Portfolio Reallocation: Partial Identification from Korean Default-Option Disclosures
 Support Geometry and Minimax Welfare Learning in Rare-Disaster Portfolios
+Statically Arbitrage-Free Implied Volatility Surface Forecasting: Geometric Pullback Dynamics, Martingale Drift Diagnostics, and Cost-Aware Delta
 
 === Planning & Robot Learning
 Permutation-Equivariant Decentralized Tree Search with Exchangeable Resource Arbitration for Multi-Agent Path Finding
