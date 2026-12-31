@@ -14,6 +14,7 @@ When the Optimal No-Trade Band Loses: Mixed Trading Costs, Robustness, and a Liq
 Signal Retirement under Trade Netting and Unobserved Alpha Decay
 Liquidation Risk and the Geometry of Rebalancing in the Perpetual-Futures Carry Trade
 Forecast optimism in drawdown-constrained portfolio policies: exact decomposition, trading memory and correction
+The Limits of Sparse Yield-Curve Information: Sharp Hedging Bounds under Maturity-Grid Uncertainty
 
 === Derivatives & Hedging
 When Does Deep Hedging Beat the No-Trade Band? Exact Benchmarks, the Centre of the Band, and Model Misspecification
