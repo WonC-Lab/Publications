@@ -27,7 +27,6 @@ Quantitative Block Homogenization for American Basket Options under Sector-Clust
 === Portfolio Choice, Stochastic Control & Optimization
 When Does an Optimal Drawdown-Constrained Policy Beat a Simple Rule?
 Size Transfer for Constrained Portfolio Policies: Exact Feasibility Layers and Mean-Field Limits
-Equivariant Pontryagin-Guided Policy Optimization for Non-Stationary Kim–Omberg Portfolio Choice
 Two-Sided A Posteriori Welfare Bounds for Constrained Epstein–Zin Portfolio Choice
 Two-Sided Water-Filling under Random Clocks: Obstacle Flows, Invariant Laws, and Quantitative Averaging
 What Pension Balances Can Reveal about Portfolio Reallocation: Partial Identification from Korean Default-Option Disclosures
